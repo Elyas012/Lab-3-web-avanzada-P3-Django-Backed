@@ -1,5 +1,3 @@
-Hola, he verificado que el modelo 'Producto' está correctamente registrado en el panel de administración de Django.
-
 Para poder ver y gestionar los datos, necesitarás crear un superusuario y ejecutar el servidor de desarrollo.
 
 Aquí tienes los pasos a seguir:
