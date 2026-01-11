@@ -1,0 +1,16 @@
+Hola, he verificado que el modelo 'Producto' está correctamente registrado en el panel de administración de Django.
+
+Para poder ver y gestionar los datos, necesitarás crear un superusuario y ejecutar el servidor de desarrollo.
+
+Aquí tienes los pasos a seguir:
+
+1. Abre una terminal en la raíz del proyecto.
+2. Activa el entorno virtual: `venv\Scripts\activate`
+3. Aplica las migraciones para crear las tablas en la base de datos: `python backend_lab\manage.py migrate`
+4. Crea un superusuario: `python backend_lab\manage.py createsuperuser`
+   - Sigue las instrucciones para introducir un nombre de usuario, correo electrónico y contraseña.
+5. Inicia el servidor de desarrollo: `python backend_lab\manage.py runserver`
+6. Abre tu navegador y ve a `http://127.0.0.1:8000/admin/`.
+7. Inicia sesión con las credenciales del superusuario que acabas de crear.
+
+Ahora deberías poder ver y gestionar los 'Productos' en el panel de administración.
